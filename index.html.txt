@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mis 15 - Malany Gobi</title>
+
+    <!-- Tipografías elegantes -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&family=Montserrat:wght@300;400&display=swap" rel="stylesheet">
+
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background-color: #f6dce3; /* rosa suave */
+            font-family: 'Montserrat', sans-serif;
+            color: #000;
+        }
+
+        .card {
+            max-width: 420px;
+            margin: 40px auto;
+            background: #fff;
+            padding: 30px;
+            text-align: center;
+            border-radius: 16px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+        }
+
+        .photo img {
+            width: 100%;
+            border-radius: 14px;
+            margin-bottom: 20px;
+        }
+
+        h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 32px;
+            margin: 10px 0;
+        }
+
+        h2 {
+            font-weight: 300;
+            font-size: 20px;
+            margin-bottom: 25px;
+        }
+
+        .details p {
+            margin: 10px 0;
+            font-size: 15px;
+        }
+
+        .gift {
+            margin-top: 25px;
+            font-size: 14px;
+        }
+
+        .button {
+            display: block;
+            margin: 30px auto 10px;
+            padding: 14px;
+            background-color: #000;
+            color: #fff;
+            text-decoration: none;
+            border-radius: 30px;
+            font-size: 15px;
+            letter-spacing: 1px;
+        }
+
+        .footer {
+            margin-top: 20px;
+            font-size: 13px;
+            color: #555;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="card">
+
+        <!-- FOTO DE REFERENCIA (LUEGO LA CAMBIÁS) -->
+        <div class="photo">
+            <img src="https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e" alt="Foto de referencia">
+        </div>
+
+        <h1>Malany Gobi</h1>
+        <h2>Mis 15 años</h2>
+
+        <div class="details">
+            <p><strong>📅 Viernes 17 de abril de 2026</strong></p>
+            <p><strong>🕙 22:00 horas</strong></p>
+            <p><strong>📍 Salón de fiestas El Chalet</strong></p>
+            <p>Bella Unión</p>
+        </div>
+
+        <div class="gift">
+            <p><strong>🎁 Regalo (opcional)</strong></p>
+            <p>Prex: <strong>22334320</strong></p>
+        </div>
+
+        <!-- BOTÓN WHATSAPP -->
+        <a class="button"
+           href="https://wa.me/59898466695?text=Hola%20💖%20Confirmo%20mi%20asistencia%20a%20los%2015%20de%20Malany%20Gobi"
+           target="_blank">
+           CONFIRMAR ASISTENCIA
+        </a>
+
+        <div class="footer">
+            Te espero para compartir una noche inolvidable ✨
+        </div>
+
+    </div>
+
+</body>
+</html>
